@@ -53,25 +53,6 @@ int main() {
     cout << "Masukkan jumlah penumpang / Enter number of passengers: ";
     if (!(cin >> jumlahPenumpang)) {
         cout << "Error: Input harus berupa angka! / Input must be a number!\n";
-        tahanLayar();
-        return 1;
-    }
-
-    if (jumlahPenumpang <= 0) {
-        cout << "Error: Jumlah penumpang harus lebih dari 0! / Number of passengers must be greater than 0!\n";
-        tahanLayar();
-        return 1;
-    }
-
-    if (pilihan < 1 || pilihan > 3) {
-        cout << "Error: Pilihan rute tidak valid! / Invalid route choice!\n";
-        return 1;
-    }
-
-    // Input Jumlah Penumpang dengan Validasi
-    cout << "Masukkan jumlah penumpang / Enter number of passengers: ";
-    if (!(cin >> jumlahPenumpang)) {
-        cout << "Error: Input harus berupa angka! / Input must be a number!\n";
         return 1;
     }
 
