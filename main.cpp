@@ -3,12 +3,13 @@
 
 using namespace std;
 
+// Fungsi untuk menghitung total pembayaran (Function to calculate total payment)
 int hitungTotal(int harga, int jumlah) {
     return harga * jumlah;
 }
 
 int main() {
-
+    // Data rute dan tarif sesuai ketentuan proyek
     string rute[3] = {"Malang - Surabaya", "Malang - Pasuruan", "Malang - Jombang"};
     string ruteEn[3] = {"Malang to Surabaya", "Malang to Pasuruan", "Malang to Jombang"};
     int tarif[3] = {35000, 20000, 25000};
@@ -25,6 +26,7 @@ int main() {
         cout << i + 1 << ". " << rute[i] << " (" << ruteEn[i] << ") - Rp " << tarif[i] << "\n";
     }
 
+    // Input Pilihan Tujuan dengan Validasi
     cout << "\nPilih tujuan (1-3) / Select destination (1-3): ";
     if (!(cin >> pilihan)) {
         cout << "Error: Input harus berupa angka! / Input must be a number!\n";
@@ -36,6 +38,7 @@ int main() {
         return 1;
     }
 
+    // Input Jumlah Penumpang dengan Validasi
     cout << "Masukkan jumlah penumpang / Enter number of passengers: ";
     if (!(cin >> jumlahPenumpang)) {
         cout << "Error: Input harus berupa angka! / Input must be a number!\n";
@@ -47,9 +50,11 @@ int main() {
         return 1;
     }
 
+    // Memanggil fungsi perhitungan total pembayaran
     int hargaSatuan = tarif[pilihan - 1];
     int totalPembayaran = hitungTotal(hargaSatuan, jumlahPenumpang);
 
+    // Menampilkan Ringkasan Pemesanan (Bilingual Output)
     cout << "\n==================================================\n";
     cout << "          RINGKASAN PEMESANAN / BOOKING SUMMARY     \n";
     cout << "==================================================\n";
@@ -64,5 +69,3 @@ int main() {
     return 0;
 }
 ```[cite: 6, 9, 16]
-
----
