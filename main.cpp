@@ -68,4 +68,3 @@ int main() {
 
     return 0;
 }
-```[cite: 6, 9, 16]
